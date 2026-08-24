@@ -31,7 +31,7 @@ Jika Anda ingin mencoba menjalankan proyek ini di perangkat lokal Anda, ikuti la
 
 1. Clone repositori ini ke komputer Anda:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/medwinajah/crm-mini-ai-scorer.git
    ```
    *(Catatan: Sesuaikan URL di atas dengan username akun GitHub yang Anda gunakan).*
 2. Masuk ke dalam direktori proyek:
